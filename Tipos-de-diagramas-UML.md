@@ -48,10 +48,14 @@ Se lo utiliza en la definición de los distintos paquetes a nivel lógico que so
 
 Está compuesta por: paquete, es el elemento imprescindible del diagrama, siendo este el que le da su nombre, se lo de define como un conjunto de elementos. Puede ser un conjunto de clases, casos de uso, componentes u otros paquetes. Pero generalmente incluye otros paquetes.
 
-**Diagrama de perfiles **
+**Diagrama de perfiles**
 
 Nos permite extender UML para su uso con una plataforma de programación en particular (como el framework .NET de Microsoft o la plataforma Java Enterprise Edition) o también modelar sistemas destinados a ser usados ​​en un dominio en particular (por ejemplo, medicina, servicios financieros o ingeniería especializada).
 
 Está compuesta por varios elementos, entre ellos están: Perfil, es un paquete que se extiende a un metamodelo de referencia permitiendo adaptar el metamodelo con directrices propias de un dominio; Metaclase, es una clase perfiles y también elemento empaquetable que pueden extenderse en uno o más dominios; Estereotipo, clase de perfil que define como una metaclase que ya existe puede extenderse como parte de un perfil; Extensión, es una relación de asociación usada para mostrar las propiedades de una clase; Aplicación de perfil, es una relación dirigida que se utiliza para mostrar qué perfiles se han aplicado a un paquete.
 
-**Diagrama de estructura compuesta   ** 
+**Diagrama de estructura compuesta**
+
+Es uno de los más recientes, es de tipo estructural  la cual contiene clases, interfaces, paquetes y sus relaciones, y que proporciona una vista lógica de todo, o parte de un sistema de software. Como su principal objetivo está el mostrar la estructura interna de un clasificador, los clasificadores de interacciones con el entorno a través de puertos y algún comportamiento de una colaboración. 
+
+Entre sus elementos están: Parte, representa una función desempeñada en tiempo de ejecución por una instancia; puerto,  punto de interacción que se puede usar para conectar clasificadores estructurados con sus partes y con el entorno; clasificador estructurado, representa una clase, a menudo una clase abstracta. 
