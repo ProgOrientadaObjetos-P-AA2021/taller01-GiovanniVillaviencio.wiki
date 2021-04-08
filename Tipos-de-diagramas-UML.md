@@ -36,3 +36,10 @@ Entre sus principales usos está la identificación de nodos físicos que utiliz
 Utiliza principalmente nodos y conexiones; los primeros son elementos que se usan para representar un elemento físico que interactúa o firma parte del sistema y las segundas representan una asociación entre dos nodos, mediante la cual son capaces de transmitir información en forma de mensajes o señales.
 
 **Diagrama de objetos**
+
+Se lo puede definir como un gráfico de instancias que incluye objetos y valores de datos, además este nos muestra una instantánea del estado detallado de un sistema en un punto en el tiempo.
+
+Los elementos que lo componen son: Objetos, cada objeto es representado con un rectángulo con su respectivo nombre y el de su clase en la parte superior 
+ siendo estos subrayados y separados por dos puntos; Atributos, similar al diagrama de clases, se muestra en un compartimento en la parte inferior del nombre del objeto; Vínculos, es la asociación entre dos objetos y se representan con una línea horizontal. 
+
+**Diagrama de paquetes**
