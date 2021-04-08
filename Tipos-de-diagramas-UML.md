@@ -86,7 +86,7 @@ Conocido por ser utilizado para especificar el comportamiento de parte del siste
 
 Los elementos que los compone son los siguientes: Estados, este modela una situación en la cual se cumple alguna condición invariante; pseudoestado, se lo define como un vértice abstracto que abarca varios tipos de vértices pasajeros en el gráfico de máquina de estado; transición, es la relación dirigida entre un estado de origen y un estado de destino.  
 
-**Diagrama de Secuencia **
+**Diagrama de Secuencia**
 
 Tiene como principal objetivo representar el intercambio de mensajes entre los distintos objetos del sistema para cumplir con una funcionalidad. Comúnmente es utilizado para para definir como se realiza un caso de uso por lo que es comúnmente utilizado junto al diagrama de casos de uso.
 
@@ -100,12 +100,12 @@ Este nos  muestra las interacciones entre objetos y partes (se representan como 
 
 Los elementos que conforman un diagrama de comunicación son: Marco, se muestran dentro de un marco rectangular con el nombre en un compartimiento en la esquina superior izquierda; Línea de vida, representa a un participante individual en la interacción; Mensaje, se muestra como una línea con una expresión de secuencia y una flecha sobre la línea.
 
-**Diagrama de Tiempos **
+**Diagrama de Tiempos**
 
 Normalmente se lo usa para para modelar el comportamiento del sistema dando especial importancia al tiempo. Estos dan un focus a las condiciones que cambian dentro y entre las líneas de vida a lo largo de un eje de tiempo lineal. 
 
 Un diagrama de tiempos está compuesto por: Línea de vida, representa a un participante individual en la interacción; estado, muestra los estados del clasificador o atributo participante; restricción de duración, restricción de intervalo que se refiere a un intervalo de duración; restricción de tiempo,  restricción de intervalo que se refiere a un intervalo de tiempo.  
 
-**Diagrama global de interacciones **
+**Diagrama global de interacciones**
 
 Es un diagrama en el cual los nodos son las interacciones o apariciones de interacción. Se enfoca en la visión general del flujo de control de las interacciones, que también puede mostrar el flujo de actividad entre los diagramas.
