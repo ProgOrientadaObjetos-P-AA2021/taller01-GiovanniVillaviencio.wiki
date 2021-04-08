@@ -65,3 +65,27 @@ Entre sus elementos están: Parte, representa una función desempeñada en tiemp
 Estos se diferencian de los estructurales, la razón es simple, muestran como se comporta un sistema de información de forma dinámica. En otras palabras, nos muestra los cambios que atraviesa un sistema a través del tiempo mientras se está en ejecutando. Son siete tipos y se clasifican de la siguiente manera: 
 
 **Diagrama de actividades**
+
+Este nos permite observar el flujo de control o el flujo de objetos, haciendo hincapié en la secuencia y las condiciones de este flujo. Son muy utilizados a la hora de describir cualquier tipo de procesos. En pocas palabras se podría decir que se usan para representar la forma en la que un sistema hace una implementación.
+
+Algunos usos en particular que se le puede dar son: deducir los requisitos de un negocio, Modelar el flujo de trabajo entre actividades o sistemas y Comprender a alto nivel las funcionalidades del sistema de información. A continuación se muestra un ejemplo de diagrama de actividades. 
+
+![](https://diagramasuml.com/wp-content/uploads/2018/09/acr8.png)
+
+**Diagrama de casos de uso **
+
+Es el diagrama más conocido y usado mas a menudo para representar los actores externos que interactúan con el sistema de información y a través de que funcionalidades se relacionan. En palabras más claras se puede decir que muestra de manera visual las distintas funciones que puede realizar un usuario  de un Sistema de Información.
+
+En si tienes varios usos se pueden mencionar los siguientes: Representar los requisitos funcionales, representar los actores que se comunican con el sistema, representar las relaciones entre requisitos funcionales y actores, Guiar el desarrollo del sistema, comunicarse de forma precisa entre cliente y desarrollador. 
+
+Además está formado por los siguientes elementos: Actores, se refiere a algo o alguien externo al sistema que interactúa de forma directa con el sistema; casos de uso, en si es una secuencia de acciones que hace el sistema y que producen un resultado que puede percibir un usuario; relaciones, son encargados de conectar los casos de uso con los actores o los casos de uso entre sí.
+
+**Diagrama de maquina de estados**
+
+Conocido por ser utilizado para especificar el comportamiento de parte del sistema diseñado a través de transiciones de estados limitados. Aunque también suele ser usado para mostrar los estados por los que pasa un componente de un sistema de información.
+
+Los elementos que los compone son los siguientes: Estados, este modela una situación en la cual se cumple alguna condición invariante; pseudoestado, se lo define como un vértice abstracto que abarca varios tipos de vértices pasajeros en el gráfico de máquina de estado; transición, es la relación dirigida entre un estado de origen y un estado de destino.  
+
+**Diagrama de Secuencia **
+
+
