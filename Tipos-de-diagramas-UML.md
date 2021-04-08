@@ -72,7 +72,7 @@ Algunos usos en particular que se le puede dar son: deducir los requisitos de un
 
 ![](https://diagramasuml.com/wp-content/uploads/2018/09/acr8.png)
 
-**Diagrama de casos de uso **
+**Diagrama de casos de uso**
 
 Es el diagrama más conocido y usado mas a menudo para representar los actores externos que interactúan con el sistema de información y a través de que funcionalidades se relacionan. En palabras más claras se puede decir que muestra de manera visual las distintas funciones que puede realizar un usuario  de un Sistema de Información.
 
@@ -88,4 +88,24 @@ Los elementos que los compone son los siguientes: Estados, este modela una situa
 
 **Diagrama de Secuencia **
 
+Tiene como principal objetivo representar el intercambio de mensajes entre los distintos objetos del sistema para cumplir con una funcionalidad. Comúnmente es utilizado para para definir como se realiza un caso de uso por lo que es comúnmente utilizado junto al diagrama de casos de uso.
 
+Ejemplo de un diagrama de secuencia 
+
+![](https://diagramasuml.com/wp-content/uploads/2018/08/seq8.png) 
+
+**Diagrama de comunicación** 
+
+Este nos  muestra las interacciones entre objetos y partes (se representan como líneas de vida) utilizando mensajes secuenciados en una disposición de forma libre. Sus principales objetivos son: Modelar el paso de mensajes entre objetos o roles, mostrar los mensajes que se transmiten ​​entre objetos y roles, Modelar escenarios alternativos dentro de casos de uso. 
+
+Los elementos que conforman un diagrama de comunicación son: Marco, se muestran dentro de un marco rectangular con el nombre en un compartimiento en la esquina superior izquierda; Línea de vida, representa a un participante individual en la interacción; Mensaje, se muestra como una línea con una expresión de secuencia y una flecha sobre la línea.
+
+**Diagrama de Tiempos **
+
+Normalmente se lo usa para para modelar el comportamiento del sistema dando especial importancia al tiempo. Estos dan un focus a las condiciones que cambian dentro y entre las líneas de vida a lo largo de un eje de tiempo lineal. 
+
+Un diagrama de tiempos está compuesto por: Línea de vida, representa a un participante individual en la interacción; estado, muestra los estados del clasificador o atributo participante; restricción de duración, restricción de intervalo que se refiere a un intervalo de duración; restricción de tiempo,  restricción de intervalo que se refiere a un intervalo de tiempo.  
+
+**Diagrama global de interacciones **
+
+Es un diagrama en el cual los nodos son las interacciones o apariciones de interacción. Se enfoca en la visión general del flujo de control de las interacciones, que también puede mostrar el flujo de actividad entre los diagramas.
