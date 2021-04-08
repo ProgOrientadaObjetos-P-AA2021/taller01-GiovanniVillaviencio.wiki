@@ -29,3 +29,10 @@ Se compone por: Componente, en si es un bloque de unidades lógicas del sistema,
 
 **Diagrama de despliegue**
   
+Se lo utiliza para representar la distribución física de los componentes software en los distintos nodos físicos de la red. Suele ser usado en conjunto con el diagrama de componentes ya que este muestra la presencia y relación de dichos componentes mientras el diagrama de despliegue se usa para ver como se sitúan estos componentes lógicos en los distintos nodos físicos.
+
+Entre sus principales usos está la identificación de nodos físicos que utilizará el sistema de información, de igual manera permite representar de forma clara la arquitectura de la red y también otorga tanto visión global como especifica en la implementación.
+
+Utiliza principalmente nodos y conexiones; los primeros son elementos que se usan para representar un elemento físico que interactúa o firma parte del sistema y las segundas representan una asociación entre dos nodos, mediante la cual son capaces de transmitir información en forma de mensajes o señales.
+
+**Diagrama de objetos**
