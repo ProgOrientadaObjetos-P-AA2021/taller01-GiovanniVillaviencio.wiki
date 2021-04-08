@@ -43,3 +43,9 @@ Los elementos que lo componen son: Objetos, cada objeto es representado con un r
  siendo estos subrayados y separados por dos puntos; Atributos, similar al diagrama de clases, se muestra en un compartimento en la parte inferior del nombre del objeto; Vínculos, es la asociación entre dos objetos y se representan con una línea horizontal. 
 
 **Diagrama de paquetes**
+
+Se lo utiliza en la definición de los distintos paquetes a nivel lógico que son parte de la aplicación y la dependencia entre ellos. Generalmente es mas concurrido en su uso por desarrolladores y analistas. Además este diagrama es utilizado en los sistemas de información con programación orientada a objetos.
+
+Está compuesta por: paquete, es el elemento imprescindible del diagrama, siendo este el que le da su nombre, se lo de define como un conjunto de elementos. Puede ser un conjunto de clases, casos de uso, componentes u otros paquetes. Pero generalmente incluye otros paquetes.
+
+**Diagrama de perfiles **
