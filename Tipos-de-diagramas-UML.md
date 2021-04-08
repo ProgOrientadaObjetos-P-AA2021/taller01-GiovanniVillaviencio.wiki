@@ -59,3 +59,9 @@ Está compuesta por varios elementos, entre ellos están: Perfil, es un paquete 
 Es uno de los más recientes, es de tipo estructural  la cual contiene clases, interfaces, paquetes y sus relaciones, y que proporciona una vista lógica de todo, o parte de un sistema de software. Como su principal objetivo está el mostrar la estructura interna de un clasificador, los clasificadores de interacciones con el entorno a través de puertos y algún comportamiento de una colaboración. 
 
 Entre sus elementos están: Parte, representa una función desempeñada en tiempo de ejecución por una instancia; puerto,  punto de interacción que se puede usar para conectar clasificadores estructurados con sus partes y con el entorno; clasificador estructurado, representa una clase, a menudo una clase abstracta. 
+
+### Diagramas de comportamiento
+
+Estos se diferencian de los estructurales, la razón es simple, muestran como se comporta un sistema de información de forma dinámica. En otras palabras, nos muestra los cambios que atraviesa un sistema a través del tiempo mientras se está en ejecutando. Son siete tipos y se clasifican de la siguiente manera: 
+
+**Diagrama de actividades**
