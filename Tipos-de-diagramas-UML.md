@@ -4,8 +4,10 @@ UML o “Unified Modeling Language” es un lenguaje estandarizado de modelado, 
 
 ![](https://diagramasuml.com/wp-content/uploads/2018/12/umlogo-300x171.png)
 
-### ## Tipos de diagramas UML
+### Tipos de diagramas UML
 
 Hoy en día en la mas reciente versión 2.5.1 de UML los tipos de diagramas se dividen en dos, siendo estos los diagramas estructurales y diagramas de comportamiento y estos se clasifican en:  
 
-### ## Diagramas estructurales 
+### Diagramas estructurales 
+Estos nos muestran la estructura estática del sistema y de todas sus partes ordenados en diferentes niveles de abstracción, en total son siete tipos de diagramas estructurales.
+  
